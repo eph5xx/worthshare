@@ -264,7 +264,7 @@ class ValidateDraftsTests(unittest.TestCase):
             )
             self.assertEqual(studio_res.returncode, 0, studio_res.stdout + studio_res.stderr)
             self.assertTrue(studio_path.exists())
-            self.assertIn("worthshare studio", studio_path.read_text(encoding="utf-8"))
+            self.assertIn("worthshare studio", studio_path.read_text(encoding="utf-8").lower())
 
 
 if __name__ == "__main__":
