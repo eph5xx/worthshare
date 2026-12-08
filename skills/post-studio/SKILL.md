@@ -8,7 +8,7 @@ description: >-
 
 # Post Studio
 
-Compile the latest (or specified) `worthshare` drafts JSON into a clean, self-contained local HTML review desk where the user can edit inline, check character/fold counts, inspect source facture receipts, copy or open X/LinkedIn compose in one click, and export a review metrics log.
+Compile the latest (or specified) `worthshare` drafts JSON into a self-contained local HTML wall of posts: a warm limewash masonry gallery showing your X and LinkedIn drafts at a glance, with authentic platform icons and brand colors, live character and LinkedIn hook checks, drag-and-drop / paste image attachments, a click-to-open focus editor with collapsible receipts, one-click X and LinkedIn publish actions, and JSON review-log export.
 
 ---
 
@@ -22,4 +22,4 @@ Compile the latest (or specified) `worthshare` drafts JSON into a clean, self-co
    ```
 
    Pass `--input <path>` or `--output <path>` if the user wants a specific batch or output location.
-3. **Report back concisely:** Share the path to the generated `studio.html`, how many drafts were loaded, and remind the user they can edit inline (auto-saved locally), verify source receipts in each card's drawer, post directly to X / LinkedIn, and click **Export review log (JSON)** afterward if they want to track pick rate and edit distance.
+3. **Report back concisely:** Share the path to the generated `studio.html`, how many drafts were loaded (and the X / LinkedIn split), and remind the user they can filter by platform, drag-and-drop or click to attach images to any post, click any card to open the focus editor, post directly to X or LinkedIn, and export the review log when finished.
